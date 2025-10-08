@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/home/neo/.config/herd-lite/bin/php",
+            "args": [
+                "/home/neo/projects/after.si/patterns.laravel.cloud/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
