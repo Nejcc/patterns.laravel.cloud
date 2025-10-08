@@ -22,9 +22,9 @@ const { stats, achievementCategories } = useGamification();
 <template>
     <WelcomeLayout>
         <Head title="Design Patterns">
-        <link rel="preconnect" href="https://rsms.me/" />
-        <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
-    </Head>
+            <link rel="preconnect" href="https://rsms.me/" />
+            <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
+        </Head>
         
         <div class="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50 dark:from-slate-900 dark:via-slate-800 dark:to-slate-900">
             <!-- Navigation -->
@@ -506,9 +506,10 @@ const { stats, achievementCategories } = useGamification();
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
                         </svg>
                     </Link>
-    </div>
+                    </div>
         </section>
 
+        </div>
     </WelcomeLayout>
 </template>
 

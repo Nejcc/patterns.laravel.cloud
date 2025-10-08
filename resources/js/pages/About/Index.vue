@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { Head, Link } from '@inertiajs/vue3';
-import FrontendLayout from '@/layouts/FrontendLayout.vue';
+import WelcomeLayout from '@/layouts/WelcomeLayout.vue';
 </script>
 
 <template>
-    <FrontendLayout>
+    <WelcomeLayout>
         <Head title="About Design Patterns" />
         
         <div class="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50 dark:from-slate-900 dark:via-slate-800 dark:to-slate-900">
@@ -136,5 +136,5 @@ import FrontendLayout from '@/layouts/FrontendLayout.vue';
                 </div>
             </section>
         </div>
-    </FrontendLayout>
+    </WelcomeLayout>
 </template>
